@@ -29,3 +29,7 @@
 正式 122 项传统整理表已接入，已有 211 项合并表逐值核对通过；另有 features/merge_features.py 严格键合并入口及可选的 41 项历史收益构建工具。按用户确定的边界，不要求迁入 CSMAR 原始构建。固定 horizon、多算法比较、多轮特征消融调度尚未完整纳入。方向/相关网络已有组件可组合使用，但原对照实验的一键全流程尚未整体迁移。论文 Word、排版、历史探索脚本不属于当前核心流程。
 
 原 N04→N06 的旧中间表依赖不可直接套用新入口；新 features 输出已含 target_return 和统一 89 字段。原 P01 导入 P02 的依赖已拆为包内公共模块。不要将原脚本命令的 --output 路径直接替换为新版要求的 --output-dir。
+
+## 2026-12-01 月频研究扩展
+
+`R/asset_pricing/run_monthly_research.R` 调用 `fama_macbeth.R` 或 `univariate_portfolio.R`；共享校验位于 `research_common.R`。输入为月度预测、实际收益、RF、控制变量或市值/风险因子的命名列表 RDS；输出回归系数、NW 推断、审计或 EW/VW 组合收益、Alpha 与运行记录。来自用户提供的 FamaMacBeth_Regression.R、Univariate_Portfolio.R。详见 [数据与运行契约](../R/asset_pricing/MONTHLY_RESEARCH.md)。正式数据尚未运行。

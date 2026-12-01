@@ -133,3 +133,7 @@ Rscript tests/test_asset_pricing.R .
 已用 36 个月、20 只股票的合成数据验证五项分析、月收益复合、80% 覆盖率、两种样本模式、多空与成本、单位换算、非法输入和单项 CLI。首月亏损回撤另有精确数值测试；五组配置和 PNG 输出也通过烟雾测试。
 
 与原六脚本对照时，分组统计、多空统计（除明确修正的最大回撤）、增量收益、CAPM/FF3/FF5、增量 alpha、换手和成本、市场状态汇总均在 1e-12 容差内一致。上述为合成兼容性验证。此后已完成正式 47 月绩效、44 月 Alpha 及共同样本分析，见 [月频报告](../../results/formal_20261117_monthly/REPORT.md)；GitHub 环境依赖恢复与本模块测试也已通过。上游网络估计或预测若含前视信息，本模块不会自动消除它。
+
+## Fama–MacBeth 与单变量组合扩展
+
+另有 `fama_macbeth.R`、`univariate_portfolio.R` 及独立入口 `run_monthly_research.R`，接收额外的月度控制变量、无风险收益和风险因子数据，提供 FM 截面回归与 EW/VW、Carhart 检验。输入及运行方法见 [扩展说明](MONTHLY_RESEARCH.md)。这两个模块不包含在原五项分析的 `--analysis all` 中。

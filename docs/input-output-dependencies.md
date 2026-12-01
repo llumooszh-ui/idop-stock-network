@@ -36,3 +36,7 @@
 5. 完整阶段网络可能含阶段后续信息；下游滞后和共同样本比较不能消除这个限制。
 
 模块的精确参数与文件名见各 README；正式 1210 日检查应在 network/features 层显式设置，不套用到合成示例。
+
+## 2026-12-01 月频研究扩展
+
+`R/asset_pricing/run_monthly_research.R` 调用 `fama_macbeth.R` 或 `univariate_portfolio.R`；共享校验位于 `research_common.R`。输入为月度预测、实际收益、RF、控制变量或市值/风险因子的命名列表 RDS；输出回归系数、NW 推断、审计或 EW/VW 组合收益、Alpha 与运行记录。来自用户提供的 FamaMacBeth_Regression.R、Univariate_Portfolio.R。详见 [数据与运行契约](../R/asset_pricing/MONTHLY_RESEARCH.md)。正式数据尚未运行。

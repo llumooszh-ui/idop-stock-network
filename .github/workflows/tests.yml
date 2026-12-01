@@ -76,3 +76,5 @@ jobs:
         run: Rscript tests/test_features.R .
       - name: Asset pricing
         run: Rscript tests/test_asset_pricing.R .
+      - name: Fama-MacBeth and univariate portfolios
+        run: Rscript tests/test_monthly_research.R .
