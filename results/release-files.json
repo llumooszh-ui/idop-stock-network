@@ -733,5 +733,180 @@
     "file": "monthly_legacy_check/comparison.json",
     "sha256": "e1821d8ba1373bc260f9a87a1b04ed0f4328c8712c39431ecc5859266b31e6d0",
     "bytes": 1411
+  },
+  {
+    "file": "monthly_research_20261201/REPORT.md",
+    "sha256": "005bf6511718cadc24dde2d272555051fa54b68be7b6d4aa7c65371351c84b06",
+    "bytes": 6671
+  },
+  {
+    "file": "monthly_research_20261201/alpha_comparison.csv",
+    "sha256": "7bdf2bd130a0cad78afc0dc9e2feb459161389cd5e2626384fe937076016a735",
+    "bytes": 30807
+  },
+  {
+    "file": "monthly_research_20261201/fama_macbeth/combined/fm_summary.csv",
+    "sha256": "ca0f59b609aafe835783eba8e71bf43dd5f9076727d6bae64036f6d693566e07",
+    "bytes": 3568
+  },
+  {
+    "file": "monthly_research_20261201/fama_macbeth/combined/monthly_coefficients.csv",
+    "sha256": "e6778d87b0ee75df5134fce0bdcd2e22f319753153275b17dcfce6a997080468",
+    "bytes": 69173
+  },
+  {
+    "file": "monthly_research_20261201/fama_macbeth/combined/monthly_regression_audit.csv",
+    "sha256": "35e94505c62078b3f1496ff6615ec4284ac5e88bcc310f0f470b18303f171cba",
+    "bytes": 9796
+  },
+  {
+    "file": "monthly_research_20261201/fama_macbeth/combined/z_audit.csv",
+    "sha256": "729e255319609716a4580ab44ca04dafb65b0dc0b7f363b66e7471b81d9464e8",
+    "bytes": 2054
+  },
+  {
+    "file": "monthly_research_20261201/fama_macbeth/combined/z_coefficients.csv",
+    "sha256": "b5b05f2b1c59ae21fb98249f9b8be25697ac9cf198877c1af3dc851c3bc89bc9",
+    "bytes": 20277
+  },
+  {
+    "file": "monthly_research_20261201/fama_macbeth/combined/z_summary.csv",
+    "sha256": "a1951171188ce443d930c965b9c4d104da3202dfe5cf882a9fd224c4d2d1c2a3",
+    "bytes": 1047
+  },
+  {
+    "file": "monthly_research_20261201/fama_macbeth/network/fm_summary.csv",
+    "sha256": "a63fcba481dfc3d97f278d8e94d81eb08413a4639c2f4c380f0d5148f86adf49",
+    "bytes": 3595
+  },
+  {
+    "file": "monthly_research_20261201/fama_macbeth/network/monthly_coefficients.csv",
+    "sha256": "b6a856e2169b55bf935d49c2685afb0c53013b5c721f6be0e7a95414314313d2",
+    "bytes": 69167
+  },
+  {
+    "file": "monthly_research_20261201/fama_macbeth/network/monthly_regression_audit.csv",
+    "sha256": "0c4028fe17d3c1120d8a4aecb2cd4c0c696b68d52c1a03c6e31bce8c02131af1",
+    "bytes": 9799
+  },
+  {
+    "file": "monthly_research_20261201/fama_macbeth/network/z_audit.csv",
+    "sha256": "5cadc63d36f5f96a2f2928eca57556223f3ad50ed92b7344b4d60bc3c74d0c25",
+    "bytes": 2049
+  },
+  {
+    "file": "monthly_research_20261201/fama_macbeth/network/z_coefficients.csv",
+    "sha256": "e749389711f442b27ea36c173e59b88b43b8686a152c4e8ee8a618a6138cc495",
+    "bytes": 20240
+  },
+  {
+    "file": "monthly_research_20261201/fama_macbeth/network/z_summary.csv",
+    "sha256": "814b4b534538ff85f75bdb03d867eda1d73ef6683ddc6e44febee5332bbd4983",
+    "bytes": 1048
+  },
+  {
+    "file": "monthly_research_20261201/fama_macbeth/traditional/fm_summary.csv",
+    "sha256": "1158b99cf045756db8dd258351685cb0916abc91ca89592a62d644a42e08325c",
+    "bytes": 3596
+  },
+  {
+    "file": "monthly_research_20261201/fama_macbeth/traditional/monthly_coefficients.csv",
+    "sha256": "f68f21e8725c42eba9d2a6afd35c9b97127185f7be79df2402a6571692d3cc4d",
+    "bytes": 69352
+  },
+  {
+    "file": "monthly_research_20261201/fama_macbeth/traditional/monthly_regression_audit.csv",
+    "sha256": "98f4872414d54bdbfd3ffcec71a6c1e1006050ab2f7d89630130b922793cf1c7",
+    "bytes": 9845
+  },
+  {
+    "file": "monthly_research_20261201/fama_macbeth/traditional/z_audit.csv",
+    "sha256": "34b1abf2fd9857a62af80d725884e30b33473cee33ee7b935aaf23af647ee954",
+    "bytes": 2053
+  },
+  {
+    "file": "monthly_research_20261201/fama_macbeth/traditional/z_coefficients.csv",
+    "sha256": "48ab572a1921e185b54112195f815223976870e2fae15c57164ed9ed5853515f",
+    "bytes": 20279
+  },
+  {
+    "file": "monthly_research_20261201/fama_macbeth/traditional/z_summary.csv",
+    "sha256": "4008a1826eddc8855e61286dc3612e641368a775bca448c6916759ed2dd24f4c",
+    "bytes": 1058
+  },
+  {
+    "file": "monthly_research_20261201/fm_comparison.csv",
+    "sha256": "678019b0cdc65566ac748b44b424d6704459b977521f5429a9072cc6208ac5df",
+    "bytes": 10962
+  },
+  {
+    "file": "monthly_research_20261201/fm_standardized_comparison.csv",
+    "sha256": "65f97e09e68d1994a6b169dbfbb7764a4d19ab3af44ea86fe24827bf07eb4eda",
+    "bytes": 3086
+  },
+  {
+    "file": "monthly_research_20261201/input_coverage.csv",
+    "sha256": "fc47d5692552bef6d8e0c7c51fe31b73d8de5847b0783e20708824d3f9b26659",
+    "bytes": 11870
+  },
+  {
+    "file": "monthly_research_20261201/input_provenance.json",
+    "sha256": "f4072082038c2e05048b829ab8c58a275a692574e744ca3a65100f9aa122e06f",
+    "bytes": 1710
+  },
+  {
+    "file": "monthly_research_20261201/portfolio_comparison.csv",
+    "sha256": "7265398ec405dafb7247da0acc015624c5d3404e7dab76e2aaf6ad477d72ee55",
+    "bytes": 18565
+  },
+  {
+    "file": "monthly_research_20261201/univariate_portfolio/combined/alpha_summary.csv",
+    "sha256": "106a3df771b55a0567095198911d3b3519d7e3146b0f7e193cd26b9ed40045b4",
+    "bytes": 10154
+  },
+  {
+    "file": "monthly_research_20261201/univariate_portfolio/combined/factor_coefficients.csv",
+    "sha256": "43bedc5dd4a00fd70566bda79ee8f6a8f3fc9216d389da99c16b5b1c7b6c4edb",
+    "bytes": 45015
+  },
+  {
+    "file": "monthly_research_20261201/univariate_portfolio/combined/portfolio_summary.csv",
+    "sha256": "8b2e68f5b999ba5aab17688c39bf83ff4f35283f0cc0abb541f2dfd691d8bafd",
+    "bytes": 6311
+  },
+  {
+    "file": "monthly_research_20261201/univariate_portfolio/network/alpha_summary.csv",
+    "sha256": "ac1fd7adc2e50b008c80e9aeffc6ec6d4b40d5a7fb8e9365535787905199f3ed",
+    "bytes": 10182
+  },
+  {
+    "file": "monthly_research_20261201/univariate_portfolio/network/factor_coefficients.csv",
+    "sha256": "08a29ce94f9ca813a460d611cb511f473404d72a12f2e755956de2a8a1608856",
+    "bytes": 45026
+  },
+  {
+    "file": "monthly_research_20261201/univariate_portfolio/network/portfolio_summary.csv",
+    "sha256": "45b4632c5a45946f515bfe36a61d14b3635a3e7c03a644544bb0f482e42d1522",
+    "bytes": 6297
+  },
+  {
+    "file": "monthly_research_20261201/univariate_portfolio/traditional/alpha_summary.csv",
+    "sha256": "5038b737012621bb92e9393d0d267dda80736070f6aee0e9eee1391019bf2083",
+    "bytes": 10124
+  },
+  {
+    "file": "monthly_research_20261201/univariate_portfolio/traditional/factor_coefficients.csv",
+    "sha256": "339c93c8b1acc6561455e7cf266ffc2b14fbe48797e3639223bc08fc1a50d53f",
+    "bytes": 44969
+  },
+  {
+    "file": "monthly_research_20261201/univariate_portfolio/traditional/portfolio_summary.csv",
+    "sha256": "9500d37e7973aabfc6eb14c1d62eab5d50ee2a6d854dd192064a6cbdd6c519f8",
+    "bytes": 6289
+  },
+  {
+    "file": "monthly_research_20261201/validation.json",
+    "sha256": "d552a25c029adec3bdd2f91b0059d3f805b6eb28a2375debecdc983007c021ca",
+    "bytes": 885
   }
 ]

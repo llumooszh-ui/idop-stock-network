@@ -23,3 +23,7 @@ python3 scripts/run_experiment.py --config scripts/experiment.example.json
 输出包含 `prediction/<model>/`、`evaluation/<A>__vs__<B>/`、每一步的 `logs/`、配置快照以及 `run_manifest.json`。manifest 记录 running/failed/complete 状态，步骤失败即停止；子进程的输入哈希、软件版本、样本信息见各模块 manifest。运行日志写入文件，终端打印计划。中断或进程强制终止可能留下 running 状态，不能当作成功。
 
 先使用合成数据验证流程，再接正式数据。本入口不代表已完成论文全流程复现。R/asset_pricing 仍单独运行，可使用此入口产出的三份月频预测。
+
+## 正式 Fama–MacBeth 输入与执行
+
+`prepare_fama_macbeth_inputs.py` 校验用户控制变量工作簿与已准备的月度数据；`run_fama_macbeth_files.R` 运行传统、网络、合并三类模型。数据契约及命令见 [月频扩展说明](../R/asset_pricing/MONTHLY_RESEARCH.md)。

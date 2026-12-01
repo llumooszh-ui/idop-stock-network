@@ -1,0 +1,39 @@
+{
+  "period": [
+    "2022-04",
+    "2025-04"
+  ],
+  "months": 37,
+  "models": [
+    "traditional",
+    "network",
+    "combined"
+  ],
+  "formal_original_script_parity_tolerance": 1e-12,
+  "monthly_research_synthetic_tests": "passed",
+  "input_adapter_tests": "passed",
+  "monthly_regressions_status": [
+    {
+      "PredictionModel": "combined",
+      "Status": "OK",
+      "count": 222
+    },
+    {
+      "PredictionModel": "network",
+      "Status": "OK",
+      "count": 222
+    },
+    {
+      "PredictionModel": "traditional",
+      "Status": "OK",
+      "count": 222
+    }
+  ],
+  "published": "Aggregate coefficients, monthly coefficients and counts only; no stock-level raw panels",
+  "limitations": [
+    "stage-network lookahead",
+    "model/specification-specific samples",
+    "raw unadjusted p-values",
+    "BETA underlying raw estimation not independently reproduced"
+  ]
+}
