@@ -134,7 +134,6 @@ renv::restore(lockfile = "renv.lock", prompt = FALSE)
 | [月频预测与资产定价](results/formal_20261117_monthly/REPORT.md) | 自然月预测、组合收益、Alpha 与交易成本分析 |
 | [共同样本稳健性](results/formal_20261117_monthly/asset_pricing_common/ROBUSTNESS_REPORT.md) | 统一股票样本后的资产定价比较 |
 | [论文 FM 表格追溯](results/paper_fm_trace_20261202/REPORT.md) | 47 月信号系数的诊断复算与论文对照，附数据验证边界 |
-| [Fama–MacBeth 与单变量组合](results/monthly_research_20261201/REPORT.md) | 控制 BETA 等变量后的截面回归、EW/VW 与四因子检验 |
 | [网络对照](results/network_benchmarks_20261119/REPORT.md) | 有向、无向和相关网络的预测比较 |
 
 例如，在已发布的网络对照实验中，2022-07-01 至 2026-03-30 的平均日 Rank IC 如下。各对照与有向模型按共同股票—日期样本评价。

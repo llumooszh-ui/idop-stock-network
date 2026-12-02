@@ -16,7 +16,7 @@
     "Original monthly RF series, needed for intercepts",
     "Original input/loading code to prove full data lineage"
   ],
-  "release_status": "Diagnostic comparison published separately; prior 37-month formal results retained",
+  "release_status": "47-month diagnostic comparison retained; 37-month release removed from the current repository at user request",
   "reference_workbooks_sha256": {
     "04_FM_最终结果_传统+网络.xlsx": "e3bf4bb09ab0af82fde3640daad511dff552f0bf89131f79a9eb58f230b8c137",
     "04_FM_最终结果_传统.xlsx": "e8f9d8545774a313bb270e19ec4998ff263c3155fad94e0addc9b8d32905053d",

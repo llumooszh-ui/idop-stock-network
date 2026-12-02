@@ -63,7 +63,7 @@ Rscript R/asset_pricing/run_monthly_research.R \
 
 FM 输出 `fm_summary.csv`、`monthly_coefficients.csv`、`monthly_regression_audit.csv`，以及 `z_summary.csv`、`z_coefficients.csv`、`z_audit.csv` 和回归面板。组合输出 EW/VW 收益、分组明细、样本数、`portfolio_summary.csv`、`factor_coefficients.csv`、`alpha_summary.csv`。另存完整 `results.rds` 和含配置、输入 MD5、R/包版本的 `manifest.rds`。股票级面板仅保留在本地输出目录。
 
-`Rscript tests/test_monthly_research.R .` 使用合成月度数据验证。现已完成 2022-04—2025-04 的三模型正式 FM 和单变量组合检验，见 [正式报告](../../results/monthly_research_20261201/REPORT.md)。下述合成测试继续用于代码验证。
+`Rscript tests/test_monthly_research.R .` 使用合成月度数据验证。当前公开结果为 [47 月论文 FM 诊断对照](../../results/paper_fm_trace_20261202/REPORT.md)，其原月收益和 RF 来源仍有验证边界。下述合成测试继续用于代码验证。
 
 迁移验证：24 个目标月、220 只模拟股票，FM 系数/汇总/标准化规格及 EW/VW 收益、组合绩效、Alpha 与用户提供的原脚本在 1e-12 容差内一致。另检查直接 OLS/NW 参照、滞后市值、重复键、无限值、月份缺口、共线性、CLI 输出与禁止覆盖行为；原五项资产定价测试单独回归验证。
 
@@ -74,9 +74,9 @@ FM 输出 `fm_summary.csv`、`monthly_coefficients.csv`、`monthly_regression_au
 ```sh
 python3 scripts/prepare_fama_macbeth_inputs.py \
   --controls-dir /path/to/FamaMacBeth控制变量 \
-  --prepared-dir outputs/monthly_research_20261201 \
+  --prepared-dir /path/to/monthly_inputs \
   --output-dir outputs/fama_macbeth/inputs \
-  --start-month 2022-04 --end-month 2025-04
+  --start-month YYYY-MM --end-month YYYY-MM
 Rscript scripts/run_fama_macbeth_files.R \
   --input-dir outputs/fama_macbeth/inputs \
   --output-dir outputs/fama_macbeth/run
@@ -85,3 +85,5 @@ Rscript scripts/run_fama_macbeth_files.R \
 `controls-dir` 需要 `BETA/BETA_long.xlsx`、`BETA/BETA_样本覆盖与审计.xlsx`（CoverageOverview 页）、`MOM_REV_MAX/ME_long.xlsx` 和 `MOM_REV_MAX/MOM_REV_MAX_long.xlsx`。适配器读取真实单元格范围，处理某些导出文件错误声明为 A1:A1 的情况。
 
 `prepared-dir` 需要三份 `traditional_predictions.csv` / `network_predictions.csv` / `combined_predictions.csv`（Month、Stkcd、PredReturn）、`monthly_returns.csv`（Month、Stkcd、Mretwd）、`monthly_factors.csv`（至少 Month、RF）。均为 UTF-8，日期为 YYYY-MM-01、代码六位字符、收益小数；这些正式输入不随仓库分发。每个输出目录必须不存在，不支持自动覆盖或续跑。原始控制变量、输入 RDS、股票级回归面板保存在本地 outputs；公开结果只包含汇总与逐月回归系数/样本审计。
+
+上述日期占位符须替换为输入数据完整覆盖的起止月份。现有 47 月论文对照是诊断复算，不能在缺少完整 RF 和原月收益数据时直接作为正式超额收益输入。
