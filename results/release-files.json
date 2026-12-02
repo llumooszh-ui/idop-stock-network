@@ -908,5 +908,20 @@
     "file": "monthly_research_20261201/validation.json",
     "sha256": "d552a25c029adec3bdd2f91b0059d3f805b6eb28a2375debecdc983007c021ca",
     "bytes": 885
+  },
+  {
+    "file": "paper_fm_trace_20261202/REPORT.md",
+    "sha256": "ae99145fff8f0de6c23c7e2d05e774347f19f0fae7f912641975c3692db6b1ea",
+    "bytes": 4606
+  },
+  {
+    "file": "paper_fm_trace_20261202/paper_signal_comparison.csv",
+    "sha256": "fa93ebdda0b4b3ba9ee2747847b89aeb3173cd8b66af8514794692fc2b919a9b",
+    "bytes": 3843
+  },
+  {
+    "file": "paper_fm_trace_20261202/trace_findings.json",
+    "sha256": "8a76021fb42bca216aa33d97a4a25b5d4ba1c12c2ded1ae0c4e53a0a6c70a7af",
+    "bytes": 1819
   }
 ]

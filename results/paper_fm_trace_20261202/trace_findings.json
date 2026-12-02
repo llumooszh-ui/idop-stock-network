@@ -1,0 +1,25 @@
+{
+  "purpose": "Diagnostic reconstruction of paper Table 2A; not a replacement formal release",
+  "period": "2022-04 through 2026-02, 47 months",
+  "predictions": "Repository results/formal_20261117_monthly/prediction; not the alternate 待检验数据 network/combined files",
+  "controls": "User supplied BETA / ME / MOM_REV_MAX long workbooks, already target-month aligned",
+  "returns": "2022-04 through 2026-01 recovered from next target-month PreviousMonthReturn in supplied controls; 2026-02 compounded existing daily returns without 80% filter",
+  "inference": "monthly OLS with intercept, six nested specifications plus standardized M6, predictor 1%/99% winsorization, NW lag4 prewhite FALSE adjust TRUE, t inference",
+  "rf": "Diagnostic raw-return regressions only. Common monthly RF shifts intercept but leaves slopes and slope inference invariant. RF is not recovered or imputed for a formal excess-return regression.",
+  "matched_signal_pairs": 21,
+  "coefficient_display_matches": true,
+  "t_display_matches": true,
+  "max_coefficient_difference": 9.80634309866169e-09,
+  "max_t_difference": 1.15342274398245e-07,
+  "pending_for_full_reproduction": [
+    "Original actual return input including February 2026",
+    "Original monthly RF series, needed for intercepts",
+    "Original input/loading code to prove full data lineage"
+  ],
+  "release_status": "Diagnostic comparison published separately; prior 37-month formal results retained",
+  "reference_workbooks_sha256": {
+    "04_FM_最终结果_传统+网络.xlsx": "e3bf4bb09ab0af82fde3640daad511dff552f0bf89131f79a9eb58f230b8c137",
+    "04_FM_最终结果_传统.xlsx": "e8f9d8545774a313bb270e19ec4998ff263c3155fad94e0addc9b8d32905053d",
+    "04_FM_最终结果_网络.xlsx": "540cd9b1cc7ff63d9f3176ce34a03692cee8bdaeba8ef620e5f6269ddbd07ddd"
+  }
+}
